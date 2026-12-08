@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Peter Ortiz 👋
 
-<!--
-**peter0c/peter0c** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance and technology leader at Microsoft, focused on AI, data, and automation that make finance teams faster and smarter. U.S. Marine Corps veteran based in Seattle.
 
-Here are some ideas to get you started:
+## What I do
+- Lead an AI v-team at Microsoft, working alongside the finance team driving finance AI transformation
+- Turn manual reporting and analytics processes into automated data workflows
+- Bridge finance, data engineering, and business partners to get programs delivered
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- **Finance Manager – Marketing Analytics**, Microsoft Commercial Marketing (2026–present)
+- **Technology Manager – Process and Tech**, Microsoft Tax & Customs (2025–2026)
+- **Senior Financial Analyst**, Microsoft Finance Rotation Program, Redmond and Singapore (2023–2025)
+- **Squad Leader**, U.S. Marine Corps
+- Chair, Microsoft Military in Finance ERG
+
+## Education and certifications
+- M.S. Computational Data Analytics, Georgia Tech (in progress)
+- Microsoft AB-620 AI Agent Builder Associate
+- Microsoft Fabric Analytics Engineer
+- Azure AI Fundamentals
+
+## Tools
+Microsoft Fabric · Python / PySpark · SQL · Power BI · Alteryx · Copilot Studio and AI agents
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/pedro-ortizcastaneda/)
