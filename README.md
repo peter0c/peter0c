@@ -8,7 +8,7 @@ Finance and technology leader at Microsoft, focused on AI, data, and automation 
 - Bridge finance, data engineering, and business partners to get programs delivered
 
 ## Featured projects
-- [**AI-Assisted Budget Intake: Program Case Study**](https://github.com/peter0c/ai-budget-intake-case-study): an anonymized case study of an AI-assisted budget intake workflow where AI advises, humans decide, and automation executes.
+- [**AI-Assisted Budget Intake: Program Case Study**](https://github.com/peter0c/ai-budget-intake-case-study): an anonymized case study of an AI-assisted budget intake workflow where AI advises, humans decide, and automation executes. [Live demo](https://peter0c.github.io/ai-budget-intake-case-study/demo/)
 
 ## Background
 - **Finance Manager – Marketing Analytics**, Microsoft Commercial Marketing (2026–present)
