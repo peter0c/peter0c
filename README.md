@@ -1,14 +1,15 @@
 # Hi, I'm Peter Ortiz 👋
 
-Finance and technology leader at Microsoft, focused on AI, data, and automation that make finance teams faster and smarter. U.S. Marine Corps veteran based in Seattle.
+I work in finance and technology at Microsoft, on AI, data, and automation for finance teams. U.S. Marine Corps veteran based in Seattle.
 
 ## What I do
-- Lead an AI v-team at Microsoft, working alongside the finance team driving finance AI transformation
+- Lead an AI v-team at Microsoft, working alongside the finance team on finance AI transformation
 - Turn manual reporting and analytics processes into automated data workflows
-- Bridge finance, data engineering, and business partners to get programs delivered
+- Work with finance, data engineering, and business partners to get programs delivered
 
 ## Featured projects
-- [**AI-Assisted Budget Intake: Program Case Study**](https://github.com/peter0c/ai-budget-intake-case-study): an anonymized case study of an AI-assisted budget intake workflow where AI advises, humans decide, and automation executes. [Live demo](https://peter0c.github.io/ai-budget-intake-case-study/demo/)
+- [**AI-Assisted Budget Intake**](https://github.com/peter0c/ai-budget-intake-case-study): an AI-assisted budget intake workflow where AI advises, humans decide, and automation executes. [Live demo](https://peter0c.github.io/ai-budget-intake-case-study/demo/)
+- [**Alteryx to Microsoft Fabric migration**](https://github.com/peter0c/alteryx-to-fabric-migration): rebuilding an Alteryx spend report as a Fabric PySpark notebook, with parity checks that prove the numbers match.
 
 ## Background
 - **Finance Manager – Marketing Analytics**, Microsoft Commercial Marketing (2026–present)
