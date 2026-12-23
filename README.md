@@ -12,7 +12,8 @@ I work in finance and technology at Microsoft, on AI, data, and automation for f
 - [**Alteryx to Microsoft Fabric migration**](https://github.com/peter0c/alteryx-to-fabric-migration): rebuilding an Alteryx spend report as a Fabric PySpark notebook, with parity checks that prove the numbers match.
 
 ## Background
-- **Finance Manager – Marketing Analytics**, Microsoft Commercial Marketing (2026–present)
+- **Technical Program Manager – Data Analytics**, Microsoft Finance Audit (2027–present)
+- **Finance Manager – Marketing Analytics**, Microsoft Commercial Marketing (2026–2026)
 - **Technology Manager – Process and Tech**, Microsoft Tax & Customs (2025–2026)
 - **Senior Financial Analyst**, Microsoft Finance Rotation Program, Redmond and Singapore (2023–2025)
 - **Squad Leader**, U.S. Marine Corps
